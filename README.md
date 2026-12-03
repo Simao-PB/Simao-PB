@@ -17,6 +17,7 @@ I like turning ideas into software that works: web apps, Android apps and games.
 | Project | What it is | Built with |
 |---|---|---|
 | ✅ **[TaskFlow](https://github.com/Simao-PB/TaskFlow-XOps)** | Task manager with a dependency-free Node.js API, automated tests, a CI pipeline on GitHub Actions, security linting and a metrics dashboard. Built with Scrum. | Node.js · JavaScript · GitHub Actions · ESLint |
+| 🚀 **[Escape Protocol](https://github.com/Simao-PB/Escape-Protocol)** | VR escape room aboard a drifting starship: restore oxygen, the reactor and the cockpit through physical puzzles, with hints and dynamic lighting and audio. | C# · Unity · XR Interaction Toolkit · OpenXR |
 | 🧪 **[Escape Lab](https://github.com/Simao-PB/EscapeLab)** | 2D action platformer set in a lab: two levels, enemies, a final boss, moving platforms and checkpoints. | JavaScript · Three.js · Rapier2D · Vite |
 | ☀️ **[Weather App](https://github.com/Simao-PB/Wheather-app)** | Current weather and 7-day forecast for any city, chaining two Open-Meteo APIs, with °C/°F and saved preferences. | JavaScript · HTML · CSS · REST API |
 | 📚 **[Student Mate](https://github.com/Simao-PB/Student_mate)** | Android app to organise studying with flashcards, a review schedule, progress stats and reminders. | Java · Android |
